@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>پارس‌کد | طراحی سه‌بعدی برای ویندوز و اندروید</title>
+<meta name="description" content="نرم‌افزار طراحی سه‌بعدی (CAD) برای ویندوز و اندروید. به‌زودی.">
+<style>
+  :root{--bg:#0b1220;--card:#121c30;--line:#24324f;--text:#e8eefc;--muted:#9aabcc;--accent:#35d0ba}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Vazirmatn,Tahoma,"Segoe UI",sans-serif;background:var(--bg);color:var(--text);line-height:1.9}
+  a{color:inherit;text-decoration:none}
+  .wrap{width:min(1080px,100% - 32px);margin-inline:auto}
+  header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 0}
+  .logo{font-weight:700;font-size:1.3rem}
+  .logo span{color:var(--accent)}
+  nav{display:flex;gap:20px;color:var(--muted);font-size:.95rem}
+  .hero{display:grid;grid-template-columns:1.1fr 1fr;gap:32px;align-items:center;padding:48px 0 64px}
+  .badge{display:inline-block;border:1px solid var(--accent);color:var(--accent);border-radius:99px;padding:2px 14px;font-size:.85rem}
+  h1{font-size:clamp(1.9rem,5vw,3.1rem);line-height:1.5;margin:16px 0;text-wrap:balance}
+  .lead{color:var(--muted);font-size:1.05rem}
+  .buttons{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+  .btn{display:inline-block;background:var(--accent);color:#06231f;font-weight:700;border-radius:10px;padding:11px 22px;border:1px solid var(--accent)}
+  .btn.ghost{background:transparent;color:var(--text);border-color:var(--line)}
+  .btn[aria-disabled="true"]{opacity:.65;cursor:not-allowed}
+  .viewport{background:var(--card) linear-gradient(var(--line) 1px,transparent 1px) 0 0/28px 28px;border:1px solid var(--line);border-radius:18px;padding:16px}
+  .viewport svg{display:block;width:100%;height:auto}
+  section{padding:48px 0;border-top:1px solid var(--line)}
+  h2{font-size:1.6rem;margin-bottom:24px}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+  .card h3{font-size:1.1rem;margin-bottom:6px;color:var(--accent)}
+  .card p{color:var(--muted);font-size:.95rem}
+  .note{color:var(--muted);margin-top:16px;font-size:.9rem}
+  details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 18px;margin-bottom:10px}
+  summary{cursor:pointer;font-weight:700}
+  details p{color:var(--muted);margin-top:8px}
+  footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);text-align:center;font-size:.9rem}
+  @media (max-width:760px){
+    nav{display:none}
+    .hero{grid-template-columns:1fr;padding-top:24px}
+    .grid{grid-template-columns:1fr}
+    .buttons .btn{flex:1 1 100%;text-align:center}
+  }
+</style>
+</head>
+<body>
+
+<header class="wrap">
+  <a class="logo" href="#">پارس<span>‌کد</span></a>
+  <nav>
+    <a href="#features">امکانات</a>
+    <a href="#download">دانلود</a>
+    <a href="#faq">پرسش‌ها</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <div>
+      <span class="badge">در دست توسعه</span>
+      <h1>ایده‌ات را سه‌بعدی طراحی کن</h1>
+      <p class="lead">پارس‌کد نرم‌افزار طراحی مهندسی (CAD) برای ویندوز و اندروید است؛ از اولین خط اسکچ تا مدل نهایی قطعه.</p>
+      <div class="buttons">
+        <a class="btn" href="#download">دریافت برنامه</a>
+        <a class="btn ghost" href="#features">مشاهده امکانات</a>
+      </div>
+    </div>
+
+    <div class="viewport">
+      <svg viewBox="0 0 400 320" role="img" aria-label="طرح یک قطعه‌ی سه‌بعدی">
+        <g stroke="#7ff0df" stroke-width="2" stroke-linejoin="round">
+          <path d="M60 180 200 110 340 180 200 250Z" fill="#1f8f82"/>
+          <path d="M60 180 200 250V290L60 220Z" fill="#14655d"/>
+          <path d="M340 180 200 250V290L340 220Z" fill="#0f4d48"/>
+          <path d="M150 100V170A50 25 0 0 0 250 170V100Z" fill="#17776c"/>
+          <ellipse cx="200" cy="100" rx="50" ry="25" fill="#27ab9a"/>
+          <ellipse cx="200" cy="100" rx="22" ry="11" fill="#0b1220"/>
+        </g>
+        <g stroke="#9aabcc" stroke-width="1" fill="none">
+          <path d="M150 90V45M250 90V45M150 55H250"/>
+          <path d="M150 55l9-4v8zM250 55l-9-4v8z" fill="#9aabcc"/>
+        </g>
+        <text x="200" y="42" fill="#e8eefc" font-size="14" text-anchor="middle" direction="ltr">Ø 50</text>
+      </svg>
+    </div>
+  </div>
+
+  <section id="features">
+    <h2>امکانات</h2>
+    <div class="grid">
+      <div class="card"><h3>اسکچ دوبعدی</h3><p>رسم خط، دایره و کمان همراه با قید و اندازه‌گذاری.</p></div>
+      <div class="card"><h3>مدل‌سازی سه‌بعدی</h3><p>اکستروژن، دوران، برش و گرد کردن لبه‌ها.</p></div>
+      <div class="card"><h3>طراحی پارامتریک</h3><p>با تغییر یک اندازه، مدل به‌روز می‌شود.</p></div>
+      <div class="card"><h3>مونتاژ</h3><p>کنار هم گذاشتن قطعه‌ها و تعریف ارتباط میان آن‌ها.</p></div>
+      <div class="card"><h3>نقشه فنی</h3><p>تهیه‌ی نما و اندازه از روی مدل.</p></div>
+      <div class="card"><h3>خروجی فایل</h3><p>ذخیره‌ی طرح برای ساخت و چاپ سه‌بعدی.</p></div>
+    </div>
+    <p class="note">امکانات ممکن است تا زمان عرضه تغییر کنند.</p>
+  </section>
+
+  <section id="download">
+    <h2>دانلود</h2>
+    <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
+      <div class="card">
+        <h3>ویندوز</h3><p>نسخه‌ی دسکتاپ</p>
+        <!-- بعد از آماده شدن: href="لینک فایل" بگذارید، aria-disabled را حذف و متن را عوض کنید -->
+        <div class="buttons"><a class="btn" aria-disabled="true">به‌زودی</a></div>
+      </div>
+      <div class="card">
+        <h3>اندروید</h3><p>نسخه‌ی موبایل و تبلت</p>
+        <div class="buttons"><a class="btn" aria-disabled="true">به‌زودی</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <h2>پرسش‌های پرتکرار</h2>
+    <details><summary>برنامه چه زمانی عرضه می‌شود؟</summary><p>برنامه در حال توسعه است و تاریخ عرضه بعداً اعلام می‌شود.</p></details>
+    <details><summary>روی چه دستگاه‌هایی کار می‌کند؟</summary><p>نسخه‌های ویندوز و اندروید در برنامه‌ی کار هستند.</p></details>
+    <details><summary>قیمت آن چقدر است؟</summary><p>جزئیات قیمت هنگام عرضه اعلام می‌شود.</p></details>
+  </section>
+</main>
+
+<footer>© ۱۴۰۵ پارس‌کد</footer>
+
+</body>
+</html>
